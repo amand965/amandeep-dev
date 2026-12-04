@@ -1,0 +1,2 @@
+# Place Blender-exported .glb / .gltf models and .hdr/.exr environment maps here.
+# Load them in React Three Fiber via @react-three/drei's useGLTF(`${import.meta.env.BASE_URL}models/your-model.glb`).

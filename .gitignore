@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Raw source files (the app loads public/images/portrait.webp)
+Editorial Portrait with Bold AS MON Typography.png
+public/images/portrait.png
+Amandeep_Sagar(26_11_2026).pdf

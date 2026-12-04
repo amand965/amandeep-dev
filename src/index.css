@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: #f6f4f0;
+    color: #171412;
+    font-family: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Multicolor Liquid-Glass Scrollbar */
+::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ede7dc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #0a45ff 0%,
+    #22d3ee 24%,
+    #a855f7 50%,
+    #ec4899 76%,
+    #ff4829 100%
+  );
+  border: 2px solid #ede7dc;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #22d3ee 0%,
+    #a855f7 34%,
+    #ec4899 66%,
+    #ff4829 88%,
+    #f59e0b 100%
+  );
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: #a855f7 #ede7dc;
+  }
+}
+
+/* Liquid Glass Card & Chromatic Text System (Light Paper Edition) */
+.liquid-glass-card {
+  --lg-x: 50%;
+  --lg-y: 50%;
+  --lg-active: 0;
+  --lg-tilt-x: 0deg;
+  --lg-tilt-y: 0deg;
+  --lg-from: #22d3ee;
+  --lg-to: #ff4829;
+  background: linear-gradient(155deg, rgba(239, 233, 223, 0.85), rgba(251, 249, 245, 0.92));
+  border: 1px solid rgba(23, 20, 18, 0.12);
+  backdrop-filter: blur(10px);
+  transform: perspective(1000px) rotateX(var(--lg-tilt-x)) rotateY(var(--lg-tilt-y));
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.45s ease;
+}
+
+.liquid-glass-card:hover {
+  border-color: rgba(23, 20, 18, 0.22);
+  box-shadow:
+    0 20px 44px -24px rgba(23, 20, 18, 0.25),
+    0 0 28px -14px color-mix(in srgb, var(--lg-from) 35%, var(--lg-to));
+}
+
+.liquid-glass-border {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  opacity: calc(var(--lg-active) * 0.95);
+  background: radial-gradient(
+    320px circle at var(--lg-x) var(--lg-y),
+    var(--lg-from),
+    var(--lg-to) 45%,
+    rgba(168, 85, 247, 0.45) 70%,
+    transparent 85%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  transition: opacity 0.35s ease;
+}
+
+.liquid-glass-sheen {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: calc(var(--lg-active) * 0.85);
+  background: radial-gradient(
+    260px circle at var(--lg-x) var(--lg-y),
+    color-mix(in srgb, var(--lg-from) 14%, transparent),
+    color-mix(in srgb, var(--lg-to) 10%, transparent) 45%,
+    transparent 75%
+  );
+  transition: opacity 0.35s ease;
+}
+
+.liquid-text {
+  background-image: linear-gradient(
+    110deg,
+    #171412 0%,
+    #171412 36%,
+    #0a45ff 54%,
+    #a855f7 68%,
+    #ff4829 84%,
+    #171412 100%
+  );
+  background-size: 260% 100%;
+  background-position: 0% 50%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transition: background-position 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.liquid-glass-card:hover .liquid-text,
+.liquid-text:hover {
+  background-position: 100% 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .liquid-glass-card {
+    transform: none;
+  }
+
+  .liquid-text {
+    transition: none;
+  }
+}
