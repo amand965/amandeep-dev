@@ -12,6 +12,7 @@ const FILTERS: { key: CategoryFilter; label: string }[] = [
   { key: 'ecommerce', label: 'E-Commerce' },
   { key: 'booking', label: 'Booking' },
   { key: 'mobile', label: 'Mobile' },
+  { key: 'web', label: 'Web & CMS' },
 ];
 
 const PROJECT_PALETTES: [string, string][] = [

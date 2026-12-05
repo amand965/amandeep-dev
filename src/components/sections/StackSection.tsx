@@ -5,7 +5,7 @@ import { SectionShell } from './SectionShell';
 const SKILL_GROUPS: { label: string; items: readonly string[]; palette: [string, string] }[] = [
   { label: 'Programming Languages', items: RESUME_DATA.skills.languages, palette: ['#0a45ff', '#22d3ee'] },
   { label: 'Backend & Architecture', items: RESUME_DATA.skills.backend, palette: ['#9333ea', '#ec4899'] },
-  { label: 'Frontend Technologies', items: RESUME_DATA.skills.frontend, palette: ['#059669', '#06b6d4'] },
+  { label: 'Frontend & React', items: RESUME_DATA.skills.frontend, palette: ['#059669', '#06b6d4'] },
   { label: 'Frameworks & Testing', items: RESUME_DATA.skills.frameworks, palette: ['#ff4829', '#f59e0b'] },
   { label: 'Databases', items: RESUME_DATA.skills.databases, palette: ['#2563eb', '#7c3aed'] },
   { label: 'APIs & Integrations', items: RESUME_DATA.skills.integrations, palette: ['#e11d48', '#f97316'] },
@@ -22,7 +22,7 @@ export function StackSection() {
       titleLines={['TECHNICAL', 'STACK']}
       fluidColors={['#059669', '#22d3ee', '#f97316', '#f43f5e']}
       accentColor="#059669"
-      description="Core engineering technologies from enterprise .NET & SQL Server backends to modern React, TypeScript, and 3D shader tooling."
+      description="Core engineering technologies from React.js, TypeScript, Node.js & MongoDB to ASP.NET Core, SQL Server, and 3D shader tooling."
     >
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {SKILL_GROUPS.map((group) => (

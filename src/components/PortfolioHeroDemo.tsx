@@ -52,7 +52,7 @@ const ELIAS_PORTFOLIO_PROPS: EliasProps = {
     roles: ['Full Stack Developer', 'Clean Architecture', '3D Web'],
     headline: ['Engineering resilient', 'enterprise systems', '& interactive web.'],
     description:
-      'B.Tech CSE graduate crafting ASP.NET Core MVC, SQL Server, and Three.js web applications.',
+      'B.Tech CSE graduate crafting React.js, Node.js, ASP.NET Core, SQL/MongoDB, and Three.js web applications.',
   },
   books: FEATURED_BOOKS,
   bookCard: {
@@ -70,9 +70,9 @@ const ELIAS_PORTFOLIO_PROPS: EliasProps = {
     sealing: 'Next Build',
     counter: 'Note',
     messages: [
-      'Architecting 4-layer Clean Architecture apps in ASP.NET Core 10 MVC with EF Core and xUnit.',
-      'Designing relational SQL Server schemas with atomic stored procedures and multi-method ledgers.',
-      'Integrating React, Three.js, GLSL shaders, GSAP, and Theatre.js for interactive storytelling.',
+      'Building 40+ component React.js & Tailwind CSS interfaces backed by Node.js, Express, MongoDB, and JWT RBAC.',
+      'Designing relational SQL Server & MongoDB schemas with atomic transactions, analytics dashboards, and payment ledgers.',
+      'Integrating React Three Fiber, GLSL shaders, GSAP, and Theatre.js for interactive 3D storytelling.',
     ],
   },
   socialLinks: [
