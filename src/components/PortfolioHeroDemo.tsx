@@ -15,10 +15,17 @@ const PROJECT_COLORS: EliasBook['colors'][] = [
   { cover: '#ffedd5', type: '#171412', spine: '#ff4829' },
 ];
 
+const COVER_LINES_BY_ID: Record<string, string[]> = {
+  'community-referral-wallet-platform': ['Community', 'Referral &', 'Wallet'],
+  'multi-website-education-franchise-crm': ['Education', 'Franchise', 'CRM'],
+  'grand-azure-hms': ['Grand Azure', 'Hotel', 'System'],
+  'admission-expert-ledgerflow': ['Admission', 'Expert', 'LedgerFlow'],
+};
+
 const FEATURED_BOOKS: EliasBook[] = RESUME_DATA.projects.slice(0, 4).map((project, index) => ({
   label: project.subtitle,
   title: project.title,
-  coverLines: project.title.split(' ').slice(0, 3),
+  coverLines: COVER_LINES_BY_ID[project.id] ?? project.title.split(' ').slice(0, 3),
   topics: project.stack.slice(0, 2),
   art: PROJECT_ART[index % PROJECT_ART.length],
   colors: PROJECT_COLORS[index % PROJECT_COLORS.length],
@@ -49,10 +56,10 @@ const ELIAS_PORTFOLIO_PROPS: EliasProps = {
     height: 1210,
   },
   intro: {
-    roles: ['Full Stack Developer', 'Clean Architecture', '3D Web'],
+    roles: ['Full Stack Developer', 'Graphic & Video Design', '3D Web'],
     headline: ['Engineering resilient', 'enterprise systems', '& interactive web.'],
     description:
-      'B.Tech CSE graduate crafting React.js, Node.js, ASP.NET Core, SQL/MongoDB, and Three.js web applications.',
+      'B.Tech CSE graduate crafting React.js, Node.js, ASP.NET Core, SQL/MongoDB, and Three.js web apps — plus graphic design & video editing with Canva and Google Flow AI.',
   },
   books: FEATURED_BOOKS,
   bookCard: {
@@ -70,9 +77,9 @@ const ELIAS_PORTFOLIO_PROPS: EliasProps = {
     sealing: 'Next Build',
     counter: 'Note',
     messages: [
-      'Building 40+ component React.js & Tailwind CSS interfaces backed by Node.js, Express, MongoDB, and JWT RBAC.',
-      'Designing relational SQL Server & MongoDB schemas with atomic transactions, analytics dashboards, and payment ledgers.',
-      'Integrating React Three Fiber, GLSL shaders, GSAP, and Theatre.js for interactive 3D storytelling.',
+      'Building dual-wallet referral platforms, multi-website franchise CRMs, and 40+ component React.js & Node.js applications.',
+      'Designing relational SQL Server & MongoDB schemas with atomic transactions, RBAC security, analytics dashboards, and payment ledgers.',
+      'Crafting graphic designs, social creatives, and edited videos with Canva, Google Flow AI, and modern AI-assisted media tools.',
     ],
   },
   socialLinks: [

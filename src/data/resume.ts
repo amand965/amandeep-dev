@@ -37,7 +37,7 @@ export const RESUME_DATA = {
     linkedinHandle: 'amandeep-sagar-344b17238',
     linkedinUrl: 'https://www.linkedin.com/in/amandeep-sagar-344b17238',
     summary:
-      'Full Stack Web Developer and Computer Science and Engineering graduate specializing in enterprise web application development, Clean Architecture, relational databases, and AI-assisted software workflows. Proficient in C#, ASP.NET Core MVC, ASP.NET Web Forms, Entity Framework Core, ADO.NET, Python, JavaScript, HTML5, CSS3, Bootstrap, and Microsoft SQL Server, with hands-on experience in REST APIs, payment gateways, Docker, and xUnit testing. Skilled in leveraging Generative AI platforms (ChatGPT, Google Gemini, Antigravity IDE) to accelerate development, automated debugging, and scalable delivery.',
+      'Full Stack Web Developer and Computer Science and Engineering graduate specializing in enterprise web application development, Clean Architecture, relational databases, and AI-assisted software workflows. Proficient in C#, ASP.NET Core MVC, ASP.NET Web Forms, Entity Framework Core, ADO.NET, Python, JavaScript, HTML5, CSS3, Bootstrap, and Microsoft SQL Server, with hands-on experience in REST APIs, payment gateways, Docker, and xUnit testing. Also experienced in graphic design and video editing using Canva, Google Flow AI, and modern AI-assisted creative tools. Skilled in leveraging Generative AI platforms (ChatGPT, Google Gemini, Antigravity IDE) to accelerate development, automated debugging, and scalable delivery.',
   },
   education: [
     {
@@ -89,6 +89,34 @@ export const RESUME_DATA = {
     },
   ] satisfies ExperienceItem[],
   projects: [
+        {
+      id: 'community-referral-wallet-platform',
+      title: 'Community Referral & Digital Wallet Platform',
+      subtitle: 'Dual-Wallet Ledger & Binary Referral System',
+      year: '2026',
+      category: 'enterprise',
+      stack: ['ASP.NET Web Forms (4.0)', 'C#', 'SQL Server', 'ADO.NET', 'CSS3', 'JavaScript'],
+      highlights: [
+        'Developed a full-stack web application with separate User and Admin panels, featuring dual-wallet ledger tracking, deposit/withdrawal workflows, and configurable plan settings.',
+        'Implemented binary hierarchy placement, automated referral/pair-matching calculations, daily capping, and milestone reward tracking using atomic SQL Server transactions via ADO.NET.',
+        'Built a centralized responsive UI (320px–1440px+), clean URL rewriting in Global.asax, and dual client/server-side form validation with a custom session-based image CAPTCHA handler.',
+        'Secured authentication and financial records using salted SHA-256 password hashing, role-based session guards, and parameterized SQL queries.',
+      ],
+    },
+    {
+      id: 'multi-website-education-franchise-crm',
+      title: 'Multi-Website Education Franchise Portal & Centralized CRM',
+      subtitle: 'Cross-Site Lead Capture & Role-Based CRM Platform',
+      year: '2026',
+      category: 'enterprise',
+      stack: ['ASP.NET Web Forms (4.0)', 'C#', 'SQL Server', 'ADO.NET', 'CSS3', 'JavaScript'],
+      highlights: [
+        'Developed a full-stack web platform and centralized Franchise CRM unifying lead capture across 4 independent institutional websites (a K–12 flagship portal, an education foundation portal, a junior wing portal, and a partner school portal) via a CORS-enabled HTTP handler API and reusable JavaScript connector without altering individual site themes.',
+        'Built role-routed Admin and Employee workspaces from a unified login, enabling administrators to onboard staff, restrict website access scopes, filter and export enquiries by source website, and monitor employee replies, follow-up remarks, and live countdown callback timers in SQL Server via ADO.NET.',
+        'Engineered a centralized, responsive UI (320px–1440px+) across 27+ public pages and all admin modules, featuring conditional form fields, live client/server validation, confirmation modals, and a custom System.Drawing PNG CAPTCHA handler supporting both session and HMAC-SHA256 token verification.',
+        'Secured authentication, exports, and data persistence using salted PBKDF2 (Rfc2898DeriveBytes) password hashing, Forms Authentication route guards, CSV formula-injection sanitization, and parameterized SQL queries.',
+      ],
+    },
     {
       id: 'grand-azure-hms',
       title: 'Grand Azure Hotel Management System (HMS)',
@@ -160,6 +188,7 @@ export const RESUME_DATA = {
         'Secured backend database operations with parameterized SQL queries, session isolation, responsive Bootstrap UI, and EmailJS transactional notifications.',
       ],
     },
+
     {
       id: 'sonandi-dairy-farm',
       title: 'Sonandi Dairy Farm & Commercial Livestock Management Platform',
@@ -371,7 +400,16 @@ export const RESUME_DATA = {
       'Visual Studio',
       'SQL Server Management Studio',
       'XAMPP',
+    ],
+    creative: [
+      'Graphic Design',
       'Canva',
+      'Google Flow AI',
+      'Video Editing',
+      'AI Video Generation',
+      'Social Media Creatives',
+      'Thumbnail & Poster Design',
+      'Visual Storytelling',
     ],
     competencies: [
       'Clean Architecture',
@@ -380,6 +418,7 @@ export const RESUME_DATA = {
       'CRUD Operations',
       'Role-Based Access Control',
       'Unit Testing',
+      'Graphic Design & Video Editing',
     ],
   },
   softSkills: [

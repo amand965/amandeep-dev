@@ -10,6 +10,7 @@ const SKILL_GROUPS: { label: string; items: readonly string[]; palette: [string,
   { label: 'Databases', items: RESUME_DATA.skills.databases, palette: ['#2563eb', '#7c3aed'] },
   { label: 'APIs & Integrations', items: RESUME_DATA.skills.integrations, palette: ['#e11d48', '#f97316'] },
   { label: 'AI Development Workflows', items: RESUME_DATA.skills.aiTools, palette: ['#0d9488', '#9333ea'] },
+  { label: 'Design & Video Editing', items: RESUME_DATA.skills.creative, palette: ['#ec4899', '#8b5cf6'] },
   { label: 'Developer Tools', items: RESUME_DATA.skills.devTools, palette: ['#d97706', '#ff4829'] },
 ];
 
@@ -22,9 +23,9 @@ export function StackSection() {
       titleLines={['TECHNICAL', 'STACK']}
       fluidColors={['#059669', '#22d3ee', '#f97316', '#f43f5e']}
       accentColor="#059669"
-      description="Core engineering technologies from React.js, TypeScript, Node.js & MongoDB to ASP.NET Core, SQL Server, and 3D shader tooling."
+      description="Core engineering technologies from React.js, TypeScript, Node.js & MongoDB to ASP.NET Core, SQL Server, 3D shaders, and creative design tooling including Canva, Google Flow AI, and video editing."
     >
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {SKILL_GROUPS.map((group) => (
           <LiquidGlassCard
             key={group.label}
